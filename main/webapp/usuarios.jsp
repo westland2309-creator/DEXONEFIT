@@ -357,6 +357,19 @@
             .modal-content {
                 padding: 25px 18px;
             }
+
+            .table-container table {
+                min-width: 680px;
+            }
+
+            .table-container th,
+            .table-container td {
+                white-space: nowrap;
+                overflow-wrap: normal;
+                word-break: normal;
+                font-size: 12px;
+                padding: 8px 10px;
+            }
         }
     </style>
 </head>
@@ -593,7 +606,7 @@
                 %>
                     <tr>
                         <td colspan="7" style="color:red;">
-                            No se pudo cargar el listado. Revisa el registro de errores del servidor.
+                            Error real: <%= escapar(e.getClass().getSimpleName() + ": " + e.getMessage()) %>
                         </td>
                     </tr>
                 <%
